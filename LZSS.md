@@ -32,12 +32,14 @@ while not eof():
             length = (control & 3) + 2
             offset = (control >> 2) & 0x3F
             copy_from_decompressed_stream(offset, length)
+            break
         case 2:
             control = read_byte() << 8
             control |= read_byte()
             length = (control & 0x3F) + 3
             offset = (control >> 6) & 0x3FF
             copy_from_decompressed_stream(offset, length)
+            break
         case 3:
             control = read_byte() << 8
             control |= read_byte()
@@ -46,6 +48,7 @@ while not eof():
             length = (control & 0x1FF) + 3
             offset = (control >> 9) & 0x7FFF
             copy_from_decompressed_stream(offset, length)
+            break
     flags >>= 2
     flag_pos--
 ```
