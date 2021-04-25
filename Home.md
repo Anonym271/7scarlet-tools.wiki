@@ -1,0 +1,1 @@
+This wiki contains information about the file format this VN contains. Use the sidebar to navigate.
