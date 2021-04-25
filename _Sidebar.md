@@ -1,6 +1,6 @@
 ### File Types
 * [[FARC Archives (*.bin)]]
-* [[TBG Files (*.tbg)]]
+* [[TBG Images (*.tbg)]]
 * [[TBX Archives (*.tbx)]]
 * [[Scenes (*.scn)]]
 
