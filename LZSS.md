@@ -10,7 +10,7 @@ The game uses an LZSS compression to store its files in the archives. LZSS compr
 ## Decompression
 The game usually uses compression type `3` and I don't know how the others work, so the following is only valid for type 3.
 
-The file contains control bytes that define wheter the next  blocks are compressed and in which way. Every control block contains information about the next 4 blocks, giving each of the 2 bits of information.
+The file contains control bytes that define wheter the next  blocks are compressed and in which way. Every control block contains information about the next 4 blocks, giving each of them 2 bits of information.
 * `0` means one uncompressed byte
 * `1` to `3` means compressed: the next two bytes will contain length and offset of the data _in the decompressed file starting at the current writing position_
 
