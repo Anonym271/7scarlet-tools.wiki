@@ -23,4 +23,4 @@ The file table starts right after the header and contains `Header.file_count` en
 The file names are stored as null-terminated ASCII strings. Their position in the file is defined by the respective file table entry but usually the segment that contains the names is located right after the file table.
 
 ### Content
-Every file is defined by its file table entry. The files are usually stored in an [[LZSS]] compressed format (they start with "LZSS" in this case) and need to be decompressed before they can be used.
+Every file is defined by its file table entry. The files are usually stored in an [[LZSS]] compressed format (they start with "LZSS" in this case) and need to be decompressed before they can be used. Compression is not needed when repacking.
