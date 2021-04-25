@@ -1,5 +1,5 @@
 # Scene Files
-The scene scripts are stored in the kind-of compiled .scn files. I do not yet know much about them, but the seem to be a string of instructions with this structure:
+The scene scripts are stored in the kind-of compiled .scn files. I do not yet know much about them, but they seem to be a string of instructions with this structure:
 
 |Offset|Type|Name|Description|
 |------|----|----|-----------|
